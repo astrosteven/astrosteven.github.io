@@ -195,6 +195,19 @@ footer.site{padding:3.2rem 0 2.4rem;border-top:1px solid var(--line);margin-top:
 .chip:hover{border-color:var(--amber);transform:translateY(-2px)}
 .chip .lead-pi{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amber)}
 
+/* ---------- SPEAKING page hero (portrait beside intro) ---------- */
+.speak-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.speak-portrait{width:100%;border-radius:var(--rad);border:1px solid var(--line);display:block}
+@media(max-width:760px){.speak-grid{grid-template-columns:1fr;gap:1.6rem}.speak-portrait{max-width:340px}}
+
+/* ---------- AUDIENCE TAGS (static, non-link labels) ---------- */
+.audience-list{display:flex;flex-wrap:wrap;gap:.55rem;margin:.3rem 0 .4rem}
+.aud{font-size:.82rem;font-weight:600;color:var(--muted);background:var(--bg3);border:1px solid var(--line);padding:.45rem .9rem;border-radius:2rem}
+/* keep .btn styling when a button lives inside .prose (prose's <a> rule otherwise hides it) */
+.prose a.btn{border-bottom:none}
+.prose a.btn-p,.prose a.btn-p:hover{color:var(--bg)}
+.prose a.btn-g{color:var(--text)} .prose a.btn-g:hover{color:var(--amber)}
+
 /* ---------- UNICORN HIGHLIGHT BOX ---------- */
 .unicorn{position:relative;overflow:hidden;border-radius:var(--rad);
 	border:1px solid #4e3580;background:
