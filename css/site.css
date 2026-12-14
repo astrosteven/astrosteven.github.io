@@ -315,3 +315,5 @@ footer.site{padding:3.2rem 0 2.4rem;border-top:1px solid var(--line);margin-top:
 .pub .pcite b{font-size:1.02rem;font-weight:700;color:var(--cyan)}
 .pubtools{display:flex;flex-wrap:wrap;gap:.9rem 1.4rem;margin:.2rem 0 .9rem;font-size:.82rem;color:var(--muted)}
 .pubtools select{background:var(--bg);color:inherit;border:1px solid rgba(255,255,255,.18);border-radius:.4rem;padding:.3rem .5rem;font:inherit;margin-left:.35rem}
+/* Publications highlights: 10 cards as two rows of five on wide windows */
+@media(min-width:1200px){#highlights .landmark-grid{grid-template-columns:repeat(5,1fr)}}
